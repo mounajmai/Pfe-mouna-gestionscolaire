@@ -1,0 +1,35 @@
+<?php //property_name_collection_6a6003c5a77e11e731f13822d0673e36
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (\Symfony\Component\VarExporter\Internal\Registry::$prototypes['ApiPlatform\\Metadata\\Property\\PropertyNameCollection'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('ApiPlatform\\Metadata\\Property\\PropertyNameCollection')),
+    ],
+    null,
+    [
+        'ApiPlatform\\Metadata\\Property\\PropertyNameCollection' => [
+            'properties' => [
+                [
+                    'id',
+                    'name',
+                    'code',
+                    'description',
+                    'coefficient',
+                    'status',
+                    'parentSubject',
+                    'subSubjects',
+                    'teacher',
+                    'class',
+                    'studentCount',
+                    'schedule',
+                    'createdAt',
+                    'updatedAt',
+                    'quizzes',
+                    'pdfCourses',
+                    'mainSubject',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    []
+)];
